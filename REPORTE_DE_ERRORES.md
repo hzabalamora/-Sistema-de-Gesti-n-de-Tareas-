@@ -1,0 +1,3 @@
+# Reporte de Errores
+
+Errores encontrados...
